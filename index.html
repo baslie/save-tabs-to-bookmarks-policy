@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — Save Tabs to Bookmarks</title>
+    <meta
+      name="description"
+      content="Privacy policy for the Save Tabs to Bookmarks Chrome extension. No data collection, no tracking, no remote code — everything stays on your device."
+    />
+    <style>
+      :root {
+        --bg: #f6f8fa;
+        --card: #ffffff;
+        --text: #1f2328;
+        --muted: #636c76;
+        --border: #d0d7de;
+        --accent: #1a73e8;
+        --accent-soft: #e8f0fe;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0d1117;
+          --card: #161b22;
+          --text: #e6edf3;
+          --muted: #9198a1;
+          --border: #30363d;
+          --accent: #4493f8;
+          --accent-soft: #11213b;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 2.5rem 1rem 4rem;
+        background: var(--bg);
+        color: var(--text);
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+          sans-serif;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 2.5rem 2.25rem;
+      }
+      h1 {
+        font-size: 1.9rem;
+        margin: 0 0 0.25rem;
+        line-height: 1.2;
+      }
+      .updated {
+        color: var(--muted);
+        font-size: 0.9rem;
+        margin: 0 0 1.75rem;
+      }
+      h2 {
+        font-size: 1.25rem;
+        margin: 2rem 0 0.6rem;
+        padding-top: 1.25rem;
+        border-top: 1px solid var(--border);
+      }
+      h2:first-of-type {
+        border-top: none;
+        padding-top: 0;
+      }
+      p {
+        margin: 0.6rem 0;
+      }
+      ul {
+        margin: 0.6rem 0;
+        padding-left: 1.4rem;
+      }
+      li {
+        margin: 0.35rem 0;
+      }
+      strong {
+        font-weight: 600;
+      }
+      a {
+        color: var(--accent);
+      }
+      code {
+        background: var(--accent-soft);
+        color: var(--text);
+        padding: 0.12em 0.4em;
+        border-radius: 5px;
+        font-size: 0.9em;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 1rem 0;
+        font-size: 0.95rem;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 0.6rem 0.75rem;
+        border: 1px solid var(--border);
+        vertical-align: top;
+      }
+      th {
+        background: var(--accent-soft);
+        font-weight: 600;
+      }
+      .lead {
+        font-size: 1.05rem;
+      }
+      footer {
+        max-width: 720px;
+        margin: 1.5rem auto 0;
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.85rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Privacy Policy — Save Tabs to Bookmarks</h1>
+      <p class="updated">Last updated: June 22, 2026</p>
+
+      <p class="lead">
+        <strong>Save Tabs to Bookmarks</strong> is designed to do one thing: save
+        the tabs of your current browser window into a bookmarks folder and,
+        optionally, close them.
+      </p>
+
+      <h2>What data the extension accesses</h2>
+      <p>
+        To perform its single function, the extension reads
+        <strong>only while you have the popup open and click Save</strong>:
+      </p>
+      <ul>
+        <li>the <strong>title and URL</strong> of the tabs in the current window;</li>
+        <li>the <strong>favicon</strong> of those tabs (for display only).</li>
+      </ul>
+      <p>This data is used solely to create bookmarks in your own browser.</p>
+
+      <h2>What the extension does NOT do</h2>
+      <ul>
+        <li>It does <strong>not</strong> collect, log, or store your browsing history.</li>
+        <li>
+          It does <strong>not</strong> send any data to any server. There are no
+          network requests, no analytics, and no third-party services.
+        </li>
+        <li>
+          It does <strong>not</strong> contain or load any remote code. All code is
+          bundled inside the extension package.
+        </li>
+      </ul>
+
+      <h2>Where your data stays</h2>
+      <ul>
+        <li>
+          Saved links are written to <strong>Chrome Bookmarks</strong>, on your own
+          device/account, using Chrome's standard bookmark sync.
+        </li>
+        <li>
+          A single preference (whether to close tabs after saving) is stored with
+          <code>chrome.storage.sync</code>, which stays within your Google account's
+          Chrome sync.
+        </li>
+      </ul>
+      <p>The developer has no access to any of this data.</p>
+
+      <h2>Permissions and why they are needed</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Permission</th>
+            <th>Why it is required</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>tabs</code></td>
+            <td>Read the title and URL of open tabs in order to save them.</td>
+          </tr>
+          <tr>
+            <td><code>bookmarks</code></td>
+            <td>Create the bookmarks folder and the saved links.</td>
+          </tr>
+          <tr>
+            <td><code>storage</code></td>
+            <td>Remember your "close after saving" preference.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Contact</h2>
+      <p>
+        For questions about this policy, contact:
+        <a href="mailto:rytrycon@gmail.com">rytrycon@gmail.com</a>
+      </p>
+    </main>
+
+    <footer>Save Tabs to Bookmarks · Chrome Extension</footer>
+  </body>
+</html>
